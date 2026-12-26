@@ -9,3 +9,5 @@ Proyek simulasi untuk mempelajari HTML, CSS, PHP native, MySQL/MariaDB, dan Git.
 4. Buka `http://localhost/telkom-company-profile/`.
 
 > Catatan: seluruh konten institusi bersifat simulasi untuk pembelajaran.
+
+Perubahan dari Laptop B.
